@@ -1,0 +1,6 @@
+{
+  "name": "Expense Buddy",
+  "description": "A modern, mobile-friendly monthly pocket money and expense tracker built for college students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
